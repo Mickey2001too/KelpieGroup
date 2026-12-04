@@ -129,6 +129,14 @@ nav a[aria-current="page"]{color:#fff;background:rgba(34,211,238,.12)}
 .kelp-floor{position:absolute;left:0;right:0;bottom:0;height:90px;z-index:1;opacity:.55}
 .sub-hero .wrap{grid-template-columns:1fr;padding-block:56px 64px}
 .sub-hero .lede{max-width:62ch}
+/* Kelpie Currents hero: current-lines image under the site's own dark overlays */
+.currents-hero{background-image:
+  linear-gradient(90deg,rgba(6,17,26,.88) 0%,rgba(6,17,26,.55) 42%,rgba(6,17,26,.18) 100%),
+  linear-gradient(0deg,rgba(6,17,26,.92) 0%,rgba(6,17,26,0) 32%),
+  url("kelpie-currents-hero.webp");
+  background-size:auto,auto,cover;
+  background-position:center,center,right center;
+  background-repeat:no-repeat}
 
 /* sections */
 section.band{padding-block:72px}
@@ -544,7 +552,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:12px 28px;justify-content:space-bet
 
 <!-- ============ NEWS ============ -->
 <div class="page" id="p-news" hidden>
-  <div class="hero sub-hero"><div class="bubbles" aria-hidden="true"></div><div class="wrap"><div class="copy">
+  <div class="hero sub-hero currents-hero"><div class="bubbles" aria-hidden="true"></div><div class="wrap"><div class="copy">
     <span class="depth">AI News · Kelpie Currents</span>
     <h2>Kelpie Currents</h2>
     <p class="lede">Plain-English AI news for busy people. What happened, what it means for you, and one thing to try this week.</p>
