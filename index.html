@@ -13,11 +13,11 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <!-- Hero + title/meta: new trust line, live Nov 8, 2026 (Michelle's pick: new hero now). -->
 <title>Missed Calls Become Booked Appointments | Kelpie Group</title>
-<meta name="description" content="Kelpie Group turns missed calls into booked appointments for salon and day spa owners, counted in your own booking system. Book a free 30-minute audit.">
+<meta name="description" content="Kelpie Group turns missed calls into booked appointments for salon and day spa owners, counted in your own booking system. Book Kelpie Group's 30-minute Workflow Audit.">
 <link rel="canonical" href="https://kelpiegroup.net/">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Missed Calls Become Booked Appointments | Kelpie Group">
-<meta property="og:description" content="Kelpie Group turns missed calls into booked appointments for salon and day spa owners, counted in your own booking system. Book a free 30-minute audit.">
+<meta property="og:description" content="Kelpie Group turns missed calls into booked appointments for salon and day spa owners, counted in your own booking system. Book Kelpie Group's 30-minute Workflow Audit.">
 <meta property="og:url" content="https://www.kelpiegroup.net/">
 <meta property="og:image" content="https://www.kelpiegroup.net/kelpie-share.jpg">
 <meta name="twitter:card" content="summary_large_image">
@@ -42,14 +42,17 @@
   },
   "description": "Practical AI help for small business owners. Missed calls become booked appointments, counted in your own booking system, built on tools I own and you control, and never run without your approval.",
   "areaServed": ["Hinesville, GA", "Ludowici, GA", "Richmond Hill, GA", "Jesup, GA", "Savannah, GA"],
-  "serviceType": ["Free 30-Minute Workflow Audit", "1-on-1 AI Power Session", "Done-for-you booking engine", "The Content Kelpie — 30 days of content", "AI Automations and Apps"],
-  "priceRange": "$97 per Power Session; other services quoted after a free Workflow Audit"
+  "serviceType": ["30-Minute Workflow Audit", "1-on-1 AI Power Session", "Done-for-you booking engine", "The Content Kelpie — 30 days of content", "AI Automations and Apps"],
+  "priceRange": "$97 per Power Session; other services quoted after a Workflow Audit"
 }
 </script>
 <style>html,body{margin:0}img{max-width:100%}[hidden]{display:none!important}</style>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap">
+<!-- Fonts load async (staged Nov 25, 2026 — perf fix): the Google Fonts CSS no longer blocks first paint. display=swap keeps the fallback font until Cinzel + Plus Jakarta Sans arrive, so the look is unchanged. Weights unchanged — every weight is used (Cinzel 600 brand wordmark; Cinzel 500 the lore quote; Plus Jakarta Sans 400 body, 500 eyebrow, 600 nav/labels, 700 headings). -->
+<link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"></noscript>
 <!-- Fonts cut Nov 7, 2026 (MichelleOS first check): five Google families → two (Plus Jakarta Sans + Cinzel). Montserrat, Sora, and JetBrains Mono now fall back to system fonts. Only call it fixed after a Lighthouse run shows it. -->
 <style>
 /* Layout: one deep-water column; each page is a dive, section labels read like a depth gauge. Single committed dark theme. */
@@ -283,7 +286,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:12px 28px;justify-content:space-bet
 <!-- ============ HOME ============ -->
 <div class="page" id="p-home">
   <div class="hero hero-photo">
-    <img class="hero-img" src="kelpie-hero.webp" alt="A glowing cyber kelpie, a water horse traced with lines of light, rising from dark water" width="1000" height="667" fetchpriority="high">
+    <img class="hero-img" src="kelpie-hero.webp" alt="A glowing cyber kelpie, a water horse traced with lines of light, rising from dark water" width="820" height="547" fetchpriority="high">
     <div class="bubbles" aria-hidden="true"></div>
     <div class="wrap">
       <div class="copy">
@@ -303,8 +306,8 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:12px 28px;justify-content:space-bet
   <section class="band" style="padding-bottom:0">
     <div class="wrap">
       <div class="cta-band">
-        <div class="stack"><span class="depth">Free tool — two minutes</span><h2>FREE: What are missed calls costing you?</h2><p>Everyone likes free stuff — this one has a job. Your phone's been ghosting your clients; put in your own numbers and see the leak for yourself. Nothing you type leaves your device. I can help you plug those leaks!</p></div>
-        <a class="btn btn-sun" href="leak-calculator.html">Run the FREE Leak Calculator</a>
+        <div class="stack"><span class="depth">Self-serve tool — two minutes</span><h2>What are missed calls costing you?</h2><p>Missed calls are lost bookings. Check your own numbers with the Booking Leak Calculator and see what they're costing you — do it yourself, in two minutes, no call needed. A self-serve tool from Kelpie Group. Nothing you type leaves your device.</p></div>
+        <a class="btn btn-sun" href="leak-calculator.html">Run the Booking Leak Calculator</a>
       </div>
     </div>
   </section>
@@ -316,24 +319,26 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:12px 28px;justify-content:space-bet
         <h2>Your phone rings while your hands are busy. Miss it, and you lose the booking.</h2>
         <p class="lede">Built for independent salon and day spa owners — 1 to 6 chairs or rooms, no full-time receptionist. Missed calls become booked appointments, counted in your own booking system, built on tools I own and you control, and never run without your approval.</p>
       </div>
+      <p class="lede">Two ways to start: the Calculator counts the leak yourself in two minutes. The Audit walks through it with me in thirty. One's self-serve, one's with me — start with whichever fits today.</p>
       <div class="grid2">
         <div class="card">
-          <span class="tag">Start here — free</span>
-          <h3>Free 30-Minute Workflow Audit</h3>
-          <p>Thirty minutes, Monday to Friday, 1 to 4 PM Eastern, on video. We count your missed calls together and map what AI can take off your plate — and you get the plan in plain English.</p>
-          <div class="btn-row"><a class="btn btn-sun" href="https://calendar.app.google/PJZyF1Ht2vgJFSdE9" target="_blank" rel="noopener">Book the free audit</a></div>
+          <span class="tag">Start here</span>
+          <h3>30-Minute Workflow Audit</h3>
+          <p class="depth">Kelpie Group's starting point.</p>
+          <p>Schedule your audit. In 30 minutes we map your next steps together — no guessing. With me, on video, Monday to Friday, 1 to 4 PM Eastern. Not a tool — a call. We count your missed calls together and work out what AI can take off your plate.</p>
+          <div class="btn-row"><a class="btn btn-sun" href="https://calendar.app.google/PJZyF1Ht2vgJFSdE9" target="_blank" rel="noopener">Schedule my audit</a></div>
         </div>
         <div class="card">
           <span class="tag">$97 per session</span>
-          <h3>1-on-1 AI Power Session</h3>
+          <h3>Kelpie Group's 1-on-1 AI Power Session</h3>
           <p>Work on the thing you're stuck on, at your pace. Leave with a plan you can run yourself — plain English, no jargon.</p>
           <div class="btn-row"><a class="btn btn-ghost" href="#services" data-go="services">See services</a></div>
         </div>
         <div class="card">
-          <span class="tag">The core — quoted after a free audit</span>
+          <span class="tag">The core — quoted after an audit</span>
           <h3>Done-for-you booking engine</h3>
           <p>It answers when your hands are busy, takes the request, and gets it into your booking system — counted in your own system, and never run without your approval.</p>
-          <div class="btn-row"><a class="btn btn-sun" href="https://calendar.app.google/PJZyF1Ht2vgJFSdE9" target="_blank" rel="noopener">Start with the free audit</a></div>
+          <div class="btn-row"><a class="btn btn-sun" href="https://calendar.app.google/PJZyF1Ht2vgJFSdE9" target="_blank" rel="noopener">Start with the audit</a></div>
         </div>
         <div class="card">
           <span class="tag">30 days of content</span>
@@ -374,7 +379,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:12px 28px;justify-content:space-bet
       <div class="head"><h2>Three steps from "where do I start?" to "it's working"</h2></div>
       <div class="steps">
         <div class="step"><b>STEP 1</b><h3>Tell me what's eating your time</h3><p>Fill out the short contact form. One or two sentences is plenty.</p></div>
-        <div class="step"><b>STEP 2</b><h3>Get a plan in plain English</h3><p>We talk it through on a free call and I map out what AI can take off your plate, with the cost up front.</p></div>
+        <div class="step"><b>STEP 2</b><h3>Get a plan in plain English</h3><p>We talk it through on your Workflow Audit call and I map out what AI can take off your plate, with the cost up front.</p></div>
         <div class="step"><b>STEP 3</b><h3>Use it with confidence</h3><p>You get a working tool and a walkthrough, so you know how to run it without me.</p></div>
       </div>
     </div>
@@ -409,15 +414,15 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:12px 28px;justify-content:space-bet
 
   <section class="band" id="faq">
     <div class="wrap">
-      <div class="head"><h2>Questions salon and spa owners ask</h2><p class="lede">The things owners ask before they book a free audit. If yours isn't here, send a message.</p></div>
+      <div class="head"><h2>Questions salon and spa owners ask</h2><p class="lede">The things owners ask before they book an audit. If yours isn't here, send a message.</p></div>
       <div class="stack">
         <div class="card">
           <h3>I keep missing calls while my hands are busy. What do you actually do about that?</h3>
-          <p>That's the whole job. I build you a booking engine that answers when you can't, takes the request, and gets it into your booking system, built on tools I own and you control — and nothing runs without your say-so. Missed calls become booked appointments, and you can count them in your own system. Start with a free 30-minute Workflow Audit and we'll count your missed calls together.</p>
+          <p>That's the whole job. I build you a booking engine that answers when you can't, takes the request, and gets it into your booking system, built on tools I own and you control — and nothing runs without your say-so. Missed calls become booked appointments, and you can count them in your own system. Start with Kelpie Group's 30-minute Workflow Audit and we'll count your missed calls together.</p>
         </div>
         <div class="card">
           <h3>What does it cost?</h3>
-          <p>It depends on what you need, which is why it starts with a free 30-minute Workflow Audit. After that I quote you a price for the setup. The one fixed price: a 1-on-1 Power Session is $97. No hourly billing, no surprise subscriptions.</p>
+          <p>It depends on what you need, which is why it starts with a 30-minute Workflow Audit. After that I quote you a price for the setup. The one fixed price: Kelpie Group's 1-on-1 Power Session is $97. No hourly billing, no surprise subscriptions.</p>
         </div>
         <div class="card">
           <h3>Do I have to buy new software?</h3>
@@ -428,8 +433,8 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:12px 28px;justify-content:space-bet
           <p>Never. You approve everything before it goes live. Drafts first, your tap, then it runs.</p>
         </div>
         <div class="card">
-          <h3>What happens on the free Workflow Audit?</h3>
-          <p>Thirty minutes on video, Monday to Friday, 1 to 4 PM Eastern. We look at how your calls and bookings flow, I map what AI can take off your plate, and you get the plan in plain English. <a href="https://calendar.app.google/PJZyF1Ht2vgJFSdE9" target="_blank" rel="noopener">Book your free audit</a></p>
+          <h3>What happens on Kelpie Group's Workflow Audit?</h3>
+          <p>Thirty minutes on video, Monday to Friday, 1 to 4 PM Eastern. We look at how your calls and bookings flow, I map what AI can take off your plate, and you get the plan in plain English. <a href="https://calendar.app.google/PJZyF1Ht2vgJFSdE9" target="_blank" rel="noopener">Schedule my audit</a></p>
         </div>
         <div class="card">
           <h3>I'm not techy. Do I have to learn a system?</h3>
@@ -462,18 +467,18 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:12px 28px;justify-content:space-bet
   <div class="hero sub-hero"><div class="bubbles" aria-hidden="true"></div><div class="wrap"><div class="copy">
     <span class="depth">Services</span>
     <h2>Ways we can work together</h2>
-    <p class="lede">Pick the one that fits where you are today. Not sure? Send a message and we'll figure it out together on a free call.</p>
+    <p class="lede">Pick the one that fits where you are today. Not sure? Send a message and we'll figure it out together on your Workflow Audit call.</p>
   </div></div></div>
 
   <section class="band"><div class="wrap">
     <article class="svc">
       <div class="copy">
-        <span class="tag">Start here — free</span>
-        <h2>Free 30-Minute Workflow Audit</h2>
-        <p>We count your missed calls together and map what AI can take off your plate. You get the plan in plain English.</p>
+        <span class="tag">Start here</span>
+        <h2>30-Minute Workflow Audit</h2>
+        <p>Schedule your audit. In 30 minutes we map your next steps together — no guessing. We count your missed calls together and work out what AI can take off your plate. You get the plan in plain English.</p>
         <ul class="ticks"><li>30 minutes on video, Monday to Friday, 1 to 4 PM Eastern</li><li>The plan is yours either way</li><li>No pressure, no follow-up blitz</li></ul>
       </div>
-      <div class="price"><strong>Free</strong><span>30 minutes, on video</span><a class="btn btn-sun" href="https://calendar.app.google/PJZyF1Ht2vgJFSdE9" target="_blank" rel="noopener">Book the free audit</a></div>
+      <div class="price"><strong>$0</strong><span>30 minutes, on video</span><a class="btn btn-sun" href="https://calendar.app.google/PJZyF1Ht2vgJFSdE9" target="_blank" rel="noopener">Schedule my audit</a></div>
     </article>
 
     <article class="svc">
@@ -493,7 +498,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:12px 28px;justify-content:space-bet
         <p>It answers the phone when your hands are busy and gets the booking into the system you already use.</p>
         <ul class="ticks"><li>Counted in your own booking system</li><li>Never runs without your approval</li></ul>
       </div>
-      <div class="price"><strong>Custom</strong><span>quoted after a free audit</span><a class="btn btn-sun" href="https://calendar.app.google/PJZyF1Ht2vgJFSdE9" target="_blank" rel="noopener">Start with the free audit</a></div>
+      <div class="price"><strong>Custom</strong><span>quoted after an audit</span><a class="btn btn-sun" href="https://calendar.app.google/PJZyF1Ht2vgJFSdE9" target="_blank" rel="noopener">Start with the audit</a></div>
     </article>
 
     <article class="svc">
@@ -503,7 +508,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:12px 28px;justify-content:space-bet
         <p>A month of posts for your salon or spa, planned and posted with your approval — and measured, so you see the numbers at day 30.</p>
         <ul class="ticks"><li>Your pick: Instagram or TikTok, shared to your Facebook</li><li>Every post approved by you before it goes out</li><li>Weekly scorecard, and a plain-English report on day 30</li></ul>
       </div>
-      <div class="price"><strong>Custom</strong><span>quoted after a free audit</span><a class="btn btn-sun" href="https://calendar.app.google/PJZyF1Ht2vgJFSdE9" target="_blank" rel="noopener">Start with the free audit</a></div>
+      <div class="price"><strong>Custom</strong><span>quoted after an audit</span><a class="btn btn-sun" href="https://calendar.app.google/PJZyF1Ht2vgJFSdE9" target="_blank" rel="noopener">Start with the audit</a></div>
     </article>
 
     <article class="svc">
@@ -513,7 +518,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:12px 28px;justify-content:space-bet
         <p>Small tools that quietly do the busywork, built around how your business already runs.</p>
         <ul class="ticks"><li>Follow-up messages and intake forms</li><li>Simple custom apps, with support if you want it</li></ul>
       </div>
-      <div class="price"><strong>Per project</strong><span>quoted after a free call</span><a class="btn btn-sun" href="#contact" data-go="contact">Send a message</a></div>
+      <div class="price"><strong>Per project</strong><span>quoted after your Workflow Audit</span><a class="btn btn-sun" href="#contact" data-go="contact">Send a message</a></div>
     </article>
   </div></section>
 </div>
@@ -572,7 +577,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:12px 28px;justify-content:space-bet
 
   <section class="band"><div class="wrap about">
     <!-- NOTE: Michelle's photo still needs to be added here (4:5 portrait). The emblem holds the spot until then. -->
-    <div class="portrait"><img src="kelpie-emblem-512.png" alt="Kelpie Group emblem" width="240" height="240" style="width:80%;height:auto"></div>
+    <div class="portrait"><img src="kelpie-emblem-512.webp" alt="Kelpie Group emblem" width="240" height="240" style="width:80%;height:auto" loading="lazy"></div>
     <div class="prose">
       <p>I'm a retired special education and technology teacher who now helps small businesses and everyday learners put AI to work. For years my job was taking something that felt complicated and making it click. That's still my job. The subject just changed.</p>
       <p>I've watched plenty of "next big things" come and go. Kelpie Group isn't about hype. It's about practical tools that fit your voice, your workflow, and your life, explained in words you already use.</p>
