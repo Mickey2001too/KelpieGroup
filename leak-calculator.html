@@ -59,28 +59,6 @@
     .msg{border:0!important}
   }
 </style>
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "WebApplication",
-  "name": "Booking Leak Calculator",
-  "applicationCategory": "BusinessApplication",
-  "operatingSystem": "Any",
-  "description": "A free tool for independent salon and day spa owners with one to six chairs or rooms and no full-time receptionist. Enter one week's numbers and it counts where bookings slipped away, ranks the three leaks, and writes a first plan for the biggest one. No email needed; answers never leave the device.",
-  "url": "https://kelpiegroup.net/leak-calculator.html",
-  "author": {
-    "@type": "Organization",
-    "name": "Kelpie Group",
-    "url": "https://kelpiegroup.net"
-  },
-  "offers": {
-    "@type": "Offer",
-    "price": "0",
-    "priceCurrency": "USD"
-  },
-  "isAccessibleForFree": true
-}
-</script>
 </head>
 <body>
 <div class="band">
@@ -89,7 +67,7 @@
 </div>
 
 <h1>Booking Leak Calculator</h1>
-<p class="sub">A free tool from Michelle for independent salon and day spa owners with one to six chairs or rooms and no full-time receptionist. Enter your own numbers from one week's tally (a notebook by the phone is enough). The calculator counts where bookings slipped away, ranks your three leaks, and writes a first plan for your biggest one. Your answers never leave this device.</p>
+<p class="sub">A self-serve tool from Kelpie Group (Michelle Butts) for independent salon and day spa owners with one to six chairs or rooms and no full-time receptionist. Enter your own numbers from one week's tally (a notebook by the phone is enough). The calculator counts where bookings slipped away, ranks your three leaks, and writes a first plan for your biggest one. Your answers never leave this device. This is the self-serve version — no call needed. Rather walk through your numbers with me? That's the <a href="https://calendar.app.google/PJZyF1Ht2vgJFSdE9">30-minute Workflow Audit</a>.</p>
 
 <div class="q">
   <p>1. What is one booked appointment worth on average?</p>
@@ -141,7 +119,7 @@
   <textarea class="msg" id="summaryText" readonly></textarea>
   <p><button class="secondary" onclick="copyField('summaryText')">Copy summary</button>
   <button class="secondary" onclick="window.print()">Save report as PDF</button></p>
-  <p class="note">Next step: want help fixing it? Book your free 30-minute Workflow Audit: <a href="https://calendar.app.google/PJZyF1Ht2vgJFSdE9">calendar.app.google/PJZyF1Ht2vgJFSdE9</a></p>
+  <p class="note">Next step: schedule your audit — in 30 minutes we map your next steps together, no guessing: <a href="https://calendar.app.google/PJZyF1Ht2vgJFSdE9">calendar.app.google/PJZyF1Ht2vgJFSdE9</a></p>
   <p class="note">Run this again next Monday, same time, fifteen minutes: count the leak, count the recovered, count the gaps, pick one fix.</p>
 </div>
 
@@ -211,7 +189,7 @@ function calc(){
     "- No-shows: " + noshows + " (" + money(noshowVal) + ")\n" +
     "- Left without rebooking: " + notrebooked + " (" + money(rebookVal) + " in future bookings at stake)\n" +
     "- Biggest leak: " + top.name + "\n" +
-    "- Next step: free 30-minute Workflow Audit — https://calendar.app.google/PJZyF1Ht2vgJFSdE9";
+    "- Next step: schedule your audit — in 30 minutes we map your next steps together, no guessing — https://calendar.app.google/PJZyF1Ht2vgJFSdE9";
   document.getElementById("result").style.display = "block";
   document.getElementById("result").scrollIntoView();
 }
